@@ -1,11 +1,11 @@
 {
-  "last_verified": "2026-11-30T03:22:40.020101+00:00",
+  "last_verified": "2026-11-30T15:16:17.683522+00:00",
   "coverage": "FULL",
   "statistics": {
-    "bitvavo_assets": 422,
+    "bitvavo_assets": 423,
     "gate_europe_assets": 214,
     "both_exchanges": 166,
-    "unique_assets": 470
+    "unique_assets": 471
   },
   "assets": [
     {
@@ -6983,6 +6983,18 @@
         {
           "exchange": "GATE_EUROPE",
           "pair": "XRP_EUR"
+        }
+      ]
+    },
+    {
+      "symbol": "XTEN",
+      "exchanges": [
+        "BITVAVO"
+      ],
+      "pairs": [
+        {
+          "exchange": "BITVAVO",
+          "pair": "XTEN-EUR"
         }
       ]
     },
