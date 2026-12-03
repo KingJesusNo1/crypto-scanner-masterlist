@@ -1,11 +1,11 @@
 {
-  "last_verified": "2026-12-02T04:20:46.773757+00:00",
+  "last_verified": "2026-12-03T04:52:59.089222+00:00",
   "coverage": "FULL",
   "statistics": {
-    "bitvavo_assets": 424,
+    "bitvavo_assets": 422,
     "gate_europe_assets": 214,
     "both_exchanges": 166,
-    "unique_assets": 472
+    "unique_assets": 470
   },
   "assets": [
     {
@@ -3405,18 +3405,6 @@
       ]
     },
     {
-      "symbol": "IQ",
-      "exchanges": [
-        "BITVAVO"
-      ],
-      "pairs": [
-        {
-          "exchange": "BITVAVO",
-          "pair": "IQ-EUR"
-        }
-      ]
-    },
-    {
       "symbol": "IRYS",
       "exchanges": [
         "BITVAVO"
@@ -6130,18 +6118,6 @@
         {
           "exchange": "BITVAVO",
           "pair": "T-EUR"
-        }
-      ]
-    },
-    {
-      "symbol": "TAI",
-      "exchanges": [
-        "BITVAVO"
-      ],
-      "pairs": [
-        {
-          "exchange": "BITVAVO",
-          "pair": "TAI-EUR"
         }
       ]
     },
