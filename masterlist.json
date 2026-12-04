@@ -1,11 +1,11 @@
 {
-  "last_verified": "2026-12-04T05:53:04.189472+00:00",
+  "last_verified": "2026-12-04T14:42:47.463285+00:00",
   "coverage": "FULL",
   "statistics": {
-    "bitvavo_assets": 420,
+    "bitvavo_assets": 419,
     "gate_europe_assets": 214,
     "both_exchanges": 166,
-    "unique_assets": 468
+    "unique_assets": 467
   },
   "assets": [
     {
@@ -6712,18 +6712,6 @@
         {
           "exchange": "BITVAVO",
           "pair": "WELL-EUR"
-        }
-      ]
-    },
-    {
-      "symbol": "WHUF",
-      "exchanges": [
-        "BITVAVO"
-      ],
-      "pairs": [
-        {
-          "exchange": "BITVAVO",
-          "pair": "WHUF-EUR"
         }
       ]
     },
