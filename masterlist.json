@@ -1,11 +1,11 @@
 {
-  "last_verified": "2026-12-03T04:52:59.089222+00:00",
+  "last_verified": "2026-12-04T05:53:04.189472+00:00",
   "coverage": "FULL",
   "statistics": {
-    "bitvavo_assets": 422,
+    "bitvavo_assets": 420,
     "gate_europe_assets": 214,
     "both_exchanges": 166,
-    "unique_assets": 470
+    "unique_assets": 468
   },
   "assets": [
     {
@@ -175,18 +175,6 @@
         {
           "exchange": "GATE_EUROPE",
           "pair": "ADA_USDC"
-        }
-      ]
-    },
-    {
-      "symbol": "ADX",
-      "exchanges": [
-        "BITVAVO"
-      ],
-      "pairs": [
-        {
-          "exchange": "BITVAVO",
-          "pair": "ADX-EUR"
         }
       ]
     },
@@ -5186,18 +5174,6 @@
         {
           "exchange": "BITVAVO",
           "pair": "QUID-EUR"
-        }
-      ]
-    },
-    {
-      "symbol": "RAD",
-      "exchanges": [
-        "BITVAVO"
-      ],
-      "pairs": [
-        {
-          "exchange": "BITVAVO",
-          "pair": "RAD-EUR"
         }
       ]
     },
