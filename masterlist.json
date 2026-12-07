@@ -1,11 +1,11 @@
 {
-  "last_verified": "2026-12-07T03:24:13.284507+00:00",
+  "last_verified": "2026-12-07T15:07:25.477770+00:00",
   "coverage": "FULL",
   "statistics": {
-    "bitvavo_assets": 419,
+    "bitvavo_assets": 418,
     "gate_europe_assets": 214,
     "both_exchanges": 166,
-    "unique_assets": 467
+    "unique_assets": 466
   },
   "assets": [
     {
@@ -2453,18 +2453,6 @@
         {
           "exchange": "BITVAVO",
           "pair": "EURCV-EUR"
-        }
-      ]
-    },
-    {
-      "symbol": "EUROP",
-      "exchanges": [
-        "BITVAVO"
-      ],
-      "pairs": [
-        {
-          "exchange": "BITVAVO",
-          "pair": "EUROP-EUR"
         }
       ]
     },
