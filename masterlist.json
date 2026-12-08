@@ -1,11 +1,11 @@
 {
-  "last_verified": "2026-12-08T04:18:20.516776+00:00",
+  "last_verified": "2026-12-08T16:36:45.363307+00:00",
   "coverage": "FULL",
   "statistics": {
-    "bitvavo_assets": 419,
+    "bitvavo_assets": 420,
     "gate_europe_assets": 214,
     "both_exchanges": 166,
-    "unique_assets": 467
+    "unique_assets": 468
   },
   "assets": [
     {
@@ -428,6 +428,18 @@
         {
           "exchange": "GATE_EUROPE",
           "pair": "ANKR_EUR"
+        }
+      ]
+    },
+    {
+      "symbol": "ANTS",
+      "exchanges": [
+        "BITVAVO"
+      ],
+      "pairs": [
+        {
+          "exchange": "BITVAVO",
+          "pair": "ANTS-EUR"
         }
       ]
     },
