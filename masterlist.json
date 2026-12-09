@@ -1,11 +1,11 @@
 {
-  "last_verified": "2026-12-09T02:31:57.676998+00:00",
+  "last_verified": "2026-12-09T16:27:28.985007+00:00",
   "coverage": "FULL",
   "statistics": {
-    "bitvavo_assets": 420,
+    "bitvavo_assets": 421,
     "gate_europe_assets": 214,
     "both_exchanges": 166,
-    "unique_assets": 468
+    "unique_assets": 469
   },
   "assets": [
     {
@@ -5958,6 +5958,18 @@
         {
           "exchange": "GATE_EUROPE",
           "pair": "STRK_USDC"
+        }
+      ]
+    },
+    {
+      "symbol": "STRN",
+      "exchanges": [
+        "BITVAVO"
+      ],
+      "pairs": [
+        {
+          "exchange": "BITVAVO",
+          "pair": "STRN-EUR"
         }
       ]
     },
