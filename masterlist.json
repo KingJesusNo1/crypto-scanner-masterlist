@@ -1,11 +1,11 @@
 {
-  "last_verified": "2026-12-14T04:59:50.997738+00:00",
+  "last_verified": "2026-12-14T22:24:58.505266+00:00",
   "coverage": "FULL",
   "statistics": {
-    "bitvavo_assets": 421,
+    "bitvavo_assets": 417,
     "gate_europe_assets": 215,
-    "both_exchanges": 166,
-    "unique_assets": 470
+    "both_exchanges": 165,
+    "unique_assets": 467
   },
   "assets": [
     {
@@ -2842,18 +2842,6 @@
       ]
     },
     {
-      "symbol": "GLMR",
-      "exchanges": [
-        "BITVAVO"
-      ],
-      "pairs": [
-        {
-          "exchange": "BITVAVO",
-          "pair": "GLMR-EUR"
-        }
-      ]
-    },
-    {
       "symbol": "GMT",
       "exchanges": [
         "BITVAVO"
@@ -2904,18 +2892,6 @@
         {
           "exchange": "GATE_EUROPE",
           "pair": "GNO_USDC"
-        }
-      ]
-    },
-    {
-      "symbol": "GNS",
-      "exchanges": [
-        "BITVAVO"
-      ],
-      "pairs": [
-        {
-          "exchange": "BITVAVO",
-          "pair": "GNS-EUR"
         }
       ]
     },
@@ -3066,14 +3042,9 @@
     {
       "symbol": "HEI",
       "exchanges": [
-        "BITVAVO",
         "GATE_EUROPE"
       ],
       "pairs": [
-        {
-          "exchange": "BITVAVO",
-          "pair": "HEI-EUR"
-        },
         {
           "exchange": "GATE_EUROPE",
           "pair": "HEI_USDC"
@@ -4366,18 +4337,6 @@
         {
           "exchange": "BITVAVO",
           "pair": "MOVE-EUR"
-        }
-      ]
-    },
-    {
-      "symbol": "MOVR",
-      "exchanges": [
-        "BITVAVO"
-      ],
-      "pairs": [
-        {
-          "exchange": "BITVAVO",
-          "pair": "MOVR-EUR"
         }
       ]
     },
