@@ -1,10 +1,10 @@
 {
-  "last_verified": "2026-12-16T08:00:08.213219+00:00",
+  "last_verified": "2026-12-16T18:53:44.945064+00:00",
   "coverage": "FULL",
   "statistics": {
     "bitvavo_assets": 418,
-    "gate_europe_assets": 215,
-    "both_exchanges": 165,
+    "gate_europe_assets": 214,
+    "both_exchanges": 164,
     "unique_assets": 468
   },
   "assets": [
@@ -7195,21 +7195,12 @@
     {
       "symbol": "ZIL",
       "exchanges": [
-        "BITVAVO",
-        "GATE_EUROPE"
+        "BITVAVO"
       ],
       "pairs": [
         {
           "exchange": "BITVAVO",
           "pair": "ZIL-EUR"
-        },
-        {
-          "exchange": "GATE_EUROPE",
-          "pair": "ZIL_EUR"
-        },
-        {
-          "exchange": "GATE_EUROPE",
-          "pair": "ZIL_USDC"
         }
       ]
     },
