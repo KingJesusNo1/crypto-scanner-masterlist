@@ -1,11 +1,11 @@
 {
-  "last_verified": "2026-12-17T14:18:12.119247+00:00",
+  "last_verified": "2026-12-17T19:42:24.047197+00:00",
   "coverage": "FULL",
   "statistics": {
-    "bitvavo_assets": 418,
+    "bitvavo_assets": 417,
     "gate_europe_assets": 214,
     "both_exchanges": 164,
-    "unique_assets": 468
+    "unique_assets": 467
   },
   "assets": [
     {
@@ -4856,18 +4856,6 @@
         {
           "exchange": "BITVAVO",
           "pair": "PNT-EUR"
-        }
-      ]
-    },
-    {
-      "symbol": "PNUT",
-      "exchanges": [
-        "BITVAVO"
-      ],
-      "pairs": [
-        {
-          "exchange": "BITVAVO",
-          "pair": "PNUT-EUR"
         }
       ]
     },
