@@ -1,11 +1,11 @@
 {
-  "last_verified": "2026-12-23T13:37:46.473698+00:00",
+  "last_verified": "2026-12-23T19:55:16.228757+00:00",
   "coverage": "FULL",
   "statistics": {
-    "bitvavo_assets": 417,
+    "bitvavo_assets": 418,
     "gate_europe_assets": 214,
     "both_exchanges": 164,
-    "unique_assets": 467
+    "unique_assets": 468
   },
   "assets": [
     {
@@ -7111,6 +7111,18 @@
         {
           "exchange": "GATE_EUROPE",
           "pair": "ZBT_EUR"
+        }
+      ]
+    },
+    {
+      "symbol": "ZEC",
+      "exchanges": [
+        "BITVAVO"
+      ],
+      "pairs": [
+        {
+          "exchange": "BITVAVO",
+          "pair": "ZEC-EUR"
         }
       ]
     },
