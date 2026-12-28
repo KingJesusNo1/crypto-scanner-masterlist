@@ -1,11 +1,11 @@
 {
-  "last_verified": "2026-12-28T08:00:15.313032+00:00",
+  "last_verified": "2026-12-28T18:56:35.121291+00:00",
   "coverage": "FULL",
   "statistics": {
-    "bitvavo_assets": 418,
+    "bitvavo_assets": 413,
     "gate_europe_assets": 214,
-    "both_exchanges": 164,
-    "unique_assets": 468
+    "both_exchanges": 163,
+    "unique_assets": 464
   },
   "assets": [
     {
@@ -240,18 +240,6 @@
         {
           "exchange": "GATE_EUROPE",
           "pair": "AFC_EUR"
-        }
-      ]
-    },
-    {
-      "symbol": "AGI",
-      "exchanges": [
-        "BITVAVO"
-      ],
-      "pairs": [
-        {
-          "exchange": "BITVAVO",
-          "pair": "AGI-EUR"
         }
       ]
     },
@@ -3066,14 +3054,9 @@
     {
       "symbol": "HFT",
       "exchanges": [
-        "BITVAVO",
         "GATE_EUROPE"
       ],
       "pairs": [
-        {
-          "exchange": "BITVAVO",
-          "pair": "HFT-EUR"
-        },
         {
           "exchange": "GATE_EUROPE",
           "pair": "HFT_USDC"
@@ -4210,18 +4193,6 @@
       ]
     },
     {
-      "symbol": "MLN",
-      "exchanges": [
-        "BITVAVO"
-      ],
-      "pairs": [
-        {
-          "exchange": "BITVAVO",
-          "pair": "MLN-EUR"
-        }
-      ]
-    },
-    {
       "symbol": "MMT",
       "exchanges": [
         "BITVAVO",
@@ -4848,18 +4819,6 @@
       ]
     },
     {
-      "symbol": "PNT",
-      "exchanges": [
-        "BITVAVO"
-      ],
-      "pairs": [
-        {
-          "exchange": "BITVAVO",
-          "pair": "PNT-EUR"
-        }
-      ]
-    },
-    {
       "symbol": "POL",
       "exchanges": [
         "BITVAVO",
@@ -5096,18 +5055,6 @@
         {
           "exchange": "BITVAVO",
           "pair": "PYTH-EUR"
-        }
-      ]
-    },
-    {
-      "symbol": "QKC",
-      "exchanges": [
-        "BITVAVO"
-      ],
-      "pairs": [
-        {
-          "exchange": "BITVAVO",
-          "pair": "QKC-EUR"
         }
       ]
     },
